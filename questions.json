@@ -1,0 +1,612 @@
+{
+  "heading": "Diphthongs (oi, oy, ou, ow)",
+  "topics": [
+    {
+      "heading": "Diphthongs (oi, oy, ou, ow)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Which word sounds like a pig noise? <br> <img width='150px' src='./assests/images/question/1.png'>",
+          
+          "options": [
+            {
+              "text": "Moo",
+              "image": "./assests/images/option/1.jpg",
+              "sound": "./assests/sounds/options/moo.mp3"
+            },
+            {
+              "text": "Bark",
+              "image": "./assests/images/option/2.jpg",
+              "sound": "./assests/sounds/options/bark.mp3"
+            },
+            {
+              "text": "Oink",
+              "image": "./assests/images/option/3.jpg",
+              "sound": "./assests/sounds/options/oink.mp3"
+            },
+            {
+              "text": "Meow",
+              "image": "./assests/images/option/4.jpg",
+              "sound": "./assests/sounds/options/meow.mp3"
+            }
+          ],
+          "answer": 2,
+          "explanation": "\"Oink\" has the \"oi\" diphthong sound and is the noise a pig makes."
+        },
+        {
+          "questionNo": 2,
+          "question": "What's a happy feeling that rhymes with <span style='color: blue; font-weight: bold;'>\"toy\"?</span><br><br>",
+          "questionSound":"./assests/sounds/question/toy.mp3",
+          "options": [
+            {
+              "text": "Sad",
+              "image": "./assests/images/option/5.jpg",
+              "sound": "./assests/sounds/options/sad.mp3"
+            },
+            {
+              "text": "Joy",
+              "image": "./assests/images/option/6.jpg",
+              "sound": "./assests/sounds/options/joy.mp3"
+            },
+            {
+              "text": "Fun",
+              "image": "./assests/images/option/7.jpg",
+              "sound": "./assests/sounds/options/fun.mp3"
+            },
+            {
+              "text": "Glad",
+              "image": "./assests/images/option/8.jpg",
+              "sound": "./assests/sounds/options/glad.mp3"
+            }
+          ],
+          "answer": 1,
+          "explanation": "\"Joy\" rhymes with \"toy\" and both have the \"oy\" diphthong sound."
+        },
+        {
+          "questionNo": 3,
+          "question": "Which word has the \"oi\" sound?",
+          "options": [
+            {
+              "text": "Dirt",
+              "image": "./assests/images/option/9.jpg",
+              "sound": "./assests/sounds/options/dirt.mp3"
+            },
+            {
+              "text": "Ground",
+              "image": "./assests/images/option/10.jpg",
+              "sound": "./assests/sounds/options/ground.mp3"
+            },
+            {
+              "text": "Soil",
+              "image": "./assests/images/option/11.jpg",
+              "sound": "./assests/sounds/options/soil.mp3"
+            },
+            {
+              "text": "Land",
+              "image": "./assests/images/option/12.jpg",
+              "sound": "./assests/sounds/options/land.mp3"
+            }
+          ],
+          "answer": 2,
+          "explanation": "\"Soil\" means earth or dirt and has the \"oi\" diphthong sound."
+        },
+        {
+          "questionNo": 4,
+          "question": "Which word has the \"ow\" sound?",
+          "options": [
+            {
+              "text": "Glass",
+              "image": "./assests/images/option/13.jpg",
+              "sound": "./assests/sounds/options/glass.mp3"
+            },
+            {
+              "text": "Room",
+              "image": "./assests/images/option/14.jpg",
+              "sound": "./assests/sounds/options/room.mp3"
+            },
+            {
+              "text": "Groom",
+              "image": "./assests/images/option/15.jpg",
+              "sound": "./assests/sounds/options/groom.mp3"
+            },
+            {
+              "text": "House",
+              "image": "./assests/images/option/16.jpg",
+              "sound": "./assests/sounds/options/house.mp3"
+            }
+          ],
+          "answer": 3,
+          "explanation": "\"Out\" means outside and has the \"ou\" diphthong sound."
+        },
+        {
+          "questionNo": 5,
+          "question": "Which word means \"not up\" and has the \"ow\" sound?",
+          "options": [
+            {
+              "text": "Up",
+              "image": "./assests/images/option/17.jpg",
+              "sound": "./assests/sounds/options/up.mp3"
+            },
+            {
+              "text": "High",
+              "image": "./assests/images/option/18.jpg",
+              "sound": "./assests/sounds/options/high.mp3"
+            },
+            {
+              "text": "Down",
+              "image": "./assests/images/option/19.jpg",
+              "sound": "./assests/sounds/options/down.mp3"
+            },
+            {
+              "text": "None of the above",
+              "image": "./assests/images/option/20.jpg",
+              "sound": "./assests/sounds/options/none of the above.mp3"
+            }
+          ],
+          "answer": 2,
+          "explanation": "\"Down\" means not up and has the \"ow\" diphthong sound."
+        },
+        {
+          "questionNo": 6,
+          "question": "Which animal likes cheese and has the \"ou\" sound?",
+          "options": [
+            {
+              "text": "Cat",
+              "image": "./assests/images/option/21.jpg",
+              "sound": "./assests/sounds/options/cat.mp3"
+            },
+            {
+              "text": "Dog",
+              "image": "./assests/images/option/22.jpg",
+              "sound": "./assests/sounds/options/dog.mp3"
+            },
+            {
+              "text": "Mouse",
+              "image": "./assests/images/option/23.jpg",
+              "sound": "./assests/sounds/options/mouse.mp3"
+            },
+            {
+              "text": "Bird",
+              "image": "./assests/images/option/24.jpg",
+              "sound": "./assests/sounds/options/bird.mp3"
+            }
+          ],
+          "answer": 2,
+          "explanation": "A \"mouse\" likes cheese and has the \"ou\" diphthong sound."
+        },
+        {
+          "questionNo": 7,
+          "question": "Which word has the \"oy\" sound?",
+          "options": [
+            {
+              "text": "See",
+              "image": "./assests/images/option/25.jpg",
+              "sound": "./assests/sounds/options/see.mp3"
+            },
+            {
+              "text": "Watch",
+              "image": "./assests/images/option/26.jpg",
+              "sound": "./assests/sounds/options/watch.mp3"
+            },
+            {
+              "text": "Look",
+              "image": "./assests/images/option/27.jpg",
+              "sound": "./assests/sounds/options/look.mp3"
+            },
+            {
+              "text": "Point",
+              "image": "./assests/images/option/28.jpg",
+              "sound": "./assests/sounds/options/point.mp3"
+            }
+          ],
+          "answer": 3,
+          "explanation": "To \"point\" means to look at something and has the \"oi\" diphthong sound."
+        },
+        {
+          "questionNo": 8,
+          "question": "Choose the correct spelling:<br><img width='150px' src='./assests/images/question/9.png'>",
+          "options": [
+            {
+              "text": "Polic"
+            },
+            {
+              "text": "Police"
+            },
+            {
+              "text": "Pollice"
+            },
+            {
+              "text": "Plice"
+            }
+          ],
+          "answer": 1,
+          "explanation": "\"Cow\" uses the \"ow\" diphthong and \"moo\" is the sound a cow makes."
+        },
+        {
+          "questionNo": 9,
+          "question": "Which word has a different sound?",
+          "options": [
+            {
+              "text": "Join",
+              "image": "./assests/images/option/33.jpg",
+              "sound": "./assests/sounds/options/join.mp3"
+            },
+            {
+              "text": "Coin",
+              "image": "./assests/images/option/34.jpg",
+              "sound": "./assests/sounds/options/coin.mp3"
+            },
+            {
+              "text": "Town",
+              "image": "./assests/images/option/35.jpg",
+              "sound": "./assests/sounds/options/town.mp3"
+            },
+            {
+              "text": "Point",
+              "image": "./assests/images/option/36.jpg",
+              "sound": "./assests/sounds/options/point.mp3"
+            }
+          ],
+          "answer": 2,
+          "explanation": "\"Town\" has a different sound. It uses the \"ow\" diphthong, while the other words (join, coin, point) all use the \"oi\" sound."
+        },
+        {
+          "questionNo": 10,
+          "question": "Fill in the blank: <br><span style='color: blue; font-weight: bold;'> The girl asked \"h__ __?\"</span> <br> <img width='150px' src='./assests/images/question/10.png'>",
+          "options": [
+            {
+              "text": "ow",
+              "image": "./assests/images/option/37.jpg",
+              "sound": "./assests/sounds/options/ow.mp3"
+            },
+            {
+              "text": "ou",
+              "image": "./assests/images/option/38.jpg",
+              "sound": "./assests/sounds/options/ou.mp3"
+            },
+            {
+              "text": "oi",
+              "image": "./assests/images/option/39.jpg",
+              "sound": "./assests/sounds/options/oi.mp3"
+            },
+            {
+              "text": "oy",
+              "image": "./assests/images/option/40.jpg",
+              "sound": "./assests/sounds/options/oy.mp3"
+            }
+          ],
+          "answer": 0,
+          "explanation": "\"How\" uses the \"ow\" diphthong."
+        },
+        {
+          "questionNo": 11,
+          "question": "The word ‘Frown’ uses which diphthong?",
+          "options": [
+            {
+              "text": "oi",
+              "image": "./assests/images/option/41.jpg",
+              "sound": "./assests/sounds/options/oi.mp3"
+            },
+            {
+              "text": "oy",
+              "image": "./assests/images/option/42.jpg",
+              "sound": "./assests/sounds/options/oy.mp3"
+            },
+            {
+              "text": "ou",
+              "image": "./assests/images/option/43.jpg",
+              "sound": "./assests/sounds/options/ou.mp3"
+            },
+            {
+              "text": "ow",
+              "image": "./assests/images/option/44.jpg",
+              "sound": "./assests/sounds/options/ow.mp3"
+            }
+          ],
+          "answer": 3,
+          "explanation": "\"Point\" uses the \"oi\" diphthong."
+        },
+        {
+          "questionNo": 12,
+          "question": "Which sentence has a spelling mistake?",
+
+          "options": [
+            {
+              "text": "I am going to school. "
+            },
+            {
+              "text": "I will play tomorrow."
+            },
+            {
+              "text": "I live in my old howse."
+            },
+            {
+              "text": "My father is a chef."
+            }
+          ],
+          "answer": 2,
+          "explanation": "\"Low\" has the \"ow\" sound like in \"now.\""
+        },
+        {
+          "questionNo": 13,
+          "question": "Find the odd one out:",
+          "options": [
+            {
+              "text": "Soil",
+              "image": "./assests/images/option/49.jpg",
+              "sound": "./assests/sounds/options/soil.mp3"
+            },
+            {
+              "text": "Boil",
+              "image": "./assests/images/option/50.jpg",
+              "sound": "./assests/sounds/options/boil.mp3"
+            },
+            {
+              "text": "Foil",
+              "image": "./assests/images/option/51.jpg",
+              "sound": "./assests/sounds/options/foil.mp3"
+            },
+            {
+              "text": "Fool",
+              "image": "./assests/images/option/52.jpg",
+              "sound": "./assests/sounds/options/fool.mp3"
+            }
+          ],
+          "answer": 3,
+          "explanation": "\"Fool\" doesn't belong. The other words (soil, boil, foil) all use the \"oi\" diphthong, while \"fool\" uses a different sound."
+        },
+        {
+          "questionNo": 14,
+          "question": "Fill in the blank: <br><span style='color: blue; font-weight: bold;'> The m__ __se ran into its hole.</span> <br> <img width='150px' src='./assests/images/question/14.png'>",
+          "options": [
+            {
+              "text": "ou",
+              "image": "./assests/images/option/53.jpg",
+              "sound": "./assests/sounds/options/ou.mp3"
+            },
+            {
+              "text": "ow",
+              "image": "./assests/images/option/54.jpg",
+              "sound": "./assests/sounds/options/ow.mp3"
+            },
+            {
+              "text": "oi",
+              "image": "./assests/images/option/55.jpg",
+              "sound": "./assests/sounds/options/oi.mp3"
+            },
+            {
+              "text": "oy",
+              "image": "./assests/images/option/56.jpg",
+              "sound": "./assests/sounds/options/oy.mp3"
+            }
+          ],
+          "answer": 0,
+          "explanation": "\"Mouse\" uses the \"ou\" diphthong to make the sound we hear in \"house\" and \"out.\""
+        },
+        {
+          "questionNo": 15,
+          "question": "Which word has the same sound as <span style='color: blue; font-weight: bold;'>\"toy\"</span>?<br><br>",
+          "questionSound":"./assests/sounds/question/toy.mp3",
+
+          "options": [
+            {
+              "text": "Ten",
+              "image": "./assests/images/option/57.jpg",
+              "sound": "./assests/sounds/options/ten.mp3"
+            },
+            {
+              "text": "Toe",
+              "image": "./assests/images/option/58.jpg",
+              "sound": "./assests/sounds/options/toe.mp3"
+            },
+            {
+              "text": "Two",
+              "image": "./assests/images/option/59.jpg",
+              "sound": "./assests/sounds/options/two.mp3"
+            },
+            {
+              "text": "Joy",
+              "image": "./assests/images/option/60.jpg",
+              "sound": "./assests/sounds/options/joy.mp3"
+            }
+          ],
+          "answer": 3,
+          "explanation": "\"Joy\" has the same sound as \"toy.\" Both words use the \"oy\" diphthong."
+        },
+        {
+          "questionNo": 16,
+          "question": "Which word has the \"ow\" sound?",
+          "options": [
+            {
+              "text": "Coin",
+              "image": "./assests/images/option/61.jpg",
+              "sound": "./assests/sounds/options/coin.mp3"
+            },
+            {
+              "text": "Toy",
+              "image": "./assests/images/option/62.jpg",
+              "sound": "./assests/sounds/options/toy.mp3"
+            },
+            {
+              "text": "House",
+              "image": "./assests/images/option/63.jpg",
+              "sound": "./assests/sounds/options/house.mp3"
+            },
+            {
+              "text": "Joy",
+              "image": "./assests/images/option/64.jpg",
+              "sound": "./assests/sounds/options/joy.mp3"
+            }
+          ],
+          "answer": 2,
+          "explanation": "\"House\" has the \"ou\" sound. When we say \"house,\" we hear the \"ou\" sound in the middle of the word, just like in \"mouse\" or \"loud.\""
+        },
+        {
+          "questionNo": 17,
+          "question": "Fill in the blank: <br><span style='color: blue; font-weight: bold;'> The c__ __n is shiny. </span><br> <img width='150px' src='./assests/images/question/17.png'>",
+          "options": [
+            {
+              "text": "oi",
+              "image": "./assests/images/option/65.jpg",
+              "sound": "./assests/sounds/options/oi.mp3"
+            },
+            {
+              "text": "oy",
+              "image": "./assests/images/option/66.jpg",
+              "sound": "./assests/sounds/options/oy.mp3"
+            },
+            {
+              "text": "ou",
+              "image": "./assests/images/option/67.jpg",
+              "sound": "./assests/sounds/options/ou.mp3"
+            },
+            {
+              "text": "ow",
+              "image": "./assests/images/option/68.jpg",
+              "sound": "./assests/sounds/options/ow.mp3"
+            }
+          ],
+          "answer": 0,
+          "explanation": "\"Coin\" uses the \"oi\" diphthong."
+        },
+        {
+          "questionNo": 18,
+          "question": "Which word rhymes with <span style='color: blue; font-weight: bold;'>\"how\"</span>? <br> <img width='150px' src='./assests/images/question/10.png'><br>",
+          "questionSound":"./assests/sounds/question/how.mp3",
+
+          "options": [
+            {
+              "text": "Low",
+              "image": "./assests/images/option/69.jpg",
+              "sound": "./assests/sounds/options/low.mp3"
+            },
+            {
+              "text": "Cow",
+              "image": "./assests/images/option/70.jpg",
+              "sound": "./assests/sounds/options/cow.mp3"
+            },
+            {
+              "text": "Toy",
+              "image": "./assests/images/option/71.jpg",
+              "sound": "./assests/sounds/options/toy.mp3"
+            },
+            {
+              "text": "Boy",
+              "image": "./assests/images/option/72.jpg",
+              "sound": "./assests/sounds/options/boy.mp3"
+            }
+          ],
+          "answer": 1,
+          "explanation": "\"Cow\" rhymes with \"how.\" Both words use the \"ow\" diphthong to make the same sound at the end."
+        },
+        {
+          "questionNo": 19,
+          "question": "Fill in the blank:<br><span style='color: blue; font-weight: bold;'> The cl__ __d is big and white.</span> <br> <img width='150px' src='./assests/images/question/19.png'>",
+          "options": [
+            {
+              "text": "oy",
+              "image": "./assests/images/option/73.jpg",
+              "sound": "./assests/sounds/options/oy.mp3"
+            },
+            {
+              "text": "ou",
+              "image": "./assests/images/option/74.jpg",
+              "sound": "./assests/sounds/options/ou.mp3"
+            },
+            {
+              "text": "oi",
+              "image": "./assests/images/option/75.jpg",
+              "sound": "./assests/sounds/options/oi.mp3"
+            },
+            {
+              "text": "ow",
+              "image": "./assests/images/option/76.jpg",
+              "sound": "./assests/sounds/options/ow.mp3"
+            }
+          ],
+          "answer": 1,
+          "explanation": "'Cloud' uses the 'ou' diphthong, which makes the same sound as in 'loud' or 'proud.'"
+        },
+        {
+          "questionNo": 20,
+          "question": "Which word rhymes with <span style='color: blue; font-weight: bold;'>\"enjoy\"</span>?<br><br>",
+          "questionSound":"./assests/sounds/question/enjoy.mp3",
+
+          "options": [
+            {
+              "text": "Toy",
+              "image": "./assests/images/option/77.jpg",
+              "sound": "./assests/sounds/options/toy.mp3"
+            },
+            {
+              "text": "Out",
+              "image": "./assests/images/option/78.jpg",
+              "sound": "./assests/sounds/options/out.mp3"
+            },
+            {
+              "text": "Loud",
+              "image": "./assests/images/option/79.jpg",
+              "sound": "./assests/sounds/options/loud.mp3"
+            },
+            {
+              "text": "Cow",
+              "image": "./assests/images/option/80.jpg",
+              "sound": "./assests/sounds/options/cow.mp3"
+            }
+          ],
+          "answer": 0,
+          "explanation": "'Toy' rhymes with 'enjoy.' Both words use the 'oy' diphthong to make the same sound at the end."
+        },
+        {
+          "questionNo": 21,
+          "question": "Which sentence shows the correct use of “stubbed”?",
+          "options": [
+            {
+              "text": "I stubbed my toe on the chair, and it hurt."
+            },
+            {
+              "text": "I stubbed my homework on the table."
+            },
+            {
+              "text": "I stubbed my shoes in the rain."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 22,
+          "question": "What does the word “frown” mean?",
+          "options": [
+            {
+              "text": "A happy smile"
+            },
+            {
+              "text": "A sad or angry face"
+            },
+            {
+              "text": "A funny joke"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 23,
+          "question": "What does “roam” mean?",
+          "options": [
+            {
+              "text": "To walk or move around without a specific direction"
+            },
+            {
+              "text": "To sit in one place quietly"
+            },
+            {
+              "text": "To run in a race"
+            }
+          ],
+          "answer": 0
+        }
+
+      ]
+    }
+  ]
+}
